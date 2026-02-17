@@ -1,0 +1,10 @@
+{
+  "agent_name": "Chef Buddy Agent",
+  "agent_id": "69944702a85bf3e9587ef9e4",
+  "agent_type": "json",
+  "accessor": "result.response.result.message",
+  "has_module_outputs": false,
+  "schema": {
+    "message": "string - The chef's response in markdown format"
+  }
+}

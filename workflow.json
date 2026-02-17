@@ -1,0 +1,35 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Message",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "chef_buddy_agent",
+        "type": "Agent",
+        "label": "Chef Buddy Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69944702a85bf3e9587ef9e4"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Recipe Response",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "chef_buddy_agent"
+      },
+      {
+        "source": "chef_buddy_agent",
+        "target": "output_node"
+      }
+    ]
+  }
+}

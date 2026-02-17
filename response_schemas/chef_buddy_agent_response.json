@@ -1,0 +1,14 @@
+{
+  "agent_name": "Chef Buddy Agent",
+  "agent_id": "69944702a85bf3e9587ef9e4",
+  "description": "A warm, friendly home-cook persona that shares recipes, provides step-by-step cooking guidance, suggests ingredient substitutions, and chats naturally about food.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string"
+  },
+  "example_response": {
+    "message": "The chef's conversational response with recipe details, tips, or substitutions in markdown format"
+  }
+}

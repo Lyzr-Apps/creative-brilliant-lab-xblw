@@ -1,0 +1,13 @@
+{
+  "agents": [
+    {
+      "agent_id": "69944702a85bf3e9587ef9e4",
+      "name": "Chef Buddy Agent",
+      "type": "single",
+      "model": "gpt-4.1",
+      "provider": "openai"
+    }
+  ],
+  "knowledge_bases": [],
+  "schedules": []
+}
